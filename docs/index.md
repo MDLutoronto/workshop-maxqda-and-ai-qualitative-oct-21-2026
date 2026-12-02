@@ -26,7 +26,7 @@ This page provides a video recording of a Map and Data Library MAXQDA and AI wor
 
 **Who:** This workshop is designed for those new to MAXQDA’s AI tools and more generally about the topic of AI in qualitative research. There is an assumption of some basic knowledge of using MAXQDA, such as working with codes. This prior knowledge can be obtained by first taking the [Introduction to Using MAXQDA for Qualitative Data Analysis workshop](https://mdlutoronto.github.io/workshop-intro-maxqda-qualitative-part1-feb-24-2026/) Skills gained in this workshop can help participants working with qualitative data from any discipline: Humanities, Social Sciences, or Sciences. There are no prerequisites or assumptions of knowledge of statistics or programming.
 
-**How:** This is a 2-hour **online** workshop, consisting of a lecture and then a series of demonstrations, which you can follow along with or just watch, interspersed with self-paced activities. 
+**How:** This is an **online** workshop, consisting of a lecture and then a series of demonstrations, which you can follow along with or just watch, interspersed with self-paced activities. 
 
 [**Recording - 1:08:32**](https://play.library.utoronto.ca/watch/528e2e125adee686e4e19a2f61a7fd7b)
 
